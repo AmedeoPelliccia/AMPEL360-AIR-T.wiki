@@ -1,6 +1,4 @@
-# Getting Started
-
-Welcome to the **AMPEL360 Q100** documentation and development environment.
+## **`Welcome`** to the **AMPEL360 Q100** documentation and development environment.
 This page explains how to set up your environment, navigate the repository, and contribute safely.
 
 ---
