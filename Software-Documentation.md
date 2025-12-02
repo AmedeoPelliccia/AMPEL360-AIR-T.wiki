@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Software Documentation</h1>
+
 <p>The <strong>XX-40_Software/</strong> bucket contains all software-related documentation for each ATA chapter, organized into 10 functional bands following DO-178C principles.</p>
 <hr>
 <h2>Band Structure</h2>
