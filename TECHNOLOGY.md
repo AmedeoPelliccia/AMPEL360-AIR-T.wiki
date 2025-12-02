@@ -3,62 +3,13 @@
 <!--StartFragment--><html><head></head><body><h1>Technology Subsystems</h1>
 <p>The <strong>T-TECHNOLOGY</strong> axis contains 15 subsystems covering all on-board aircraft systems. This is the largest and most technically complex axis in the OPT-IN Framework.</p>
 <hr>
-<h2>Subsystem Overview</h2>
-<pre><code class="language-mermaid">mindmap
-  root((T-TECHNOLOGY))
-    A-AIRFRAME
-      Structure
-      Doors, Windows
-      Fuselage, Wings
-    M-MECHANICS
-      Flight Controls
-      Hydraulics
-      Landing Gear
-    E1-ENVIRONMENT
-      Air Conditioning
-      Fire Protection
-      Ice &amp; Rain
-    D-DATA
-      Recording Systems
-    E2-ENERGY
-      Electrical Power
-      Inerting
-    O-OPERATING_SYSTEMS
-      IMA Governance
-    P-PROPULSION
-      Engines
-      Fuel Control
-      APU
-    E3-ELECTRONICS
-      Navigation
-      Avionics Hardware
-    L1-LOGICS
-      Autoflight
-      Control Laws
-    L2-LINKS
-      Communications
-      Networks
-    I-INFO_INTEL
-      Displays
-      Maintenance Systems
-    C1-COCKPIT_CABIN
-      Interior Systems
-      Lighting, Water
-    C2-CIRCULAR_CRYO
-      H₂ Fuel Systems
-      SAF, Carbon Accounting
-    I2-R_AND_D
-      AI Integration
-      Advanced Features
-    A2-AERODYNAMICS
-      Active Aero
-      Manipulation
-</code></pre>
-<hr>
-<h2>Complete ATA Mapping</h2>
-<h3>A — Airframe</h3>
-<p>Structures, doors, windows, fuselage, nacelles, stabilizers, wings.</p>
 
+<html>
+<body>
+<!--StartFragment--><h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">Complete ATA Mapping</h2>
+<h3 class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5">A — Airframe</h3>
+<p class="font-claude-response-body whitespace-normal break-words">Structures, doors, windows, fuselage, nacelles, stabilizers, wings.</p>
+<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 ATA | Title | Key Content
 -- | -- | --
 20 | Standard Practices - Airframe | General procedures
@@ -71,14 +22,13 @@ ATA | Title | Key Content
 56 | Windows | Flight deck, cabin windows
 57 | Wings | BWB integrated wing structure
 
-
-<hr>
-<h2>Related Pages</h2>
-<ul>
-<li>[[OPT-IN Framework]]</li>
-<li>[[ATA Chapter Guide]]</li>
-<li>[[Software Documentation]]</li>
-<li>[[Cross-ATA Buckets]]</li>
-</ul></body></html><!--EndFragment-->
+</pre>
+<hr class="border-border-300 my-2">
+<h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">Related Pages</h2>
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
+<li class="whitespace-normal break-words">[[OPT-IN Framework]]</li>
+<li class="whitespace-normal break-words">[[ATA Chapter Guide]]</li>
+<li class="whitespace-normal break-words">[[Software Documentation]]</li>
+<li class="whitespace-normal break-words">[[Cross-ATA Buckets]]</li></ul><!--EndFragment-->
 </body>
 </html>
