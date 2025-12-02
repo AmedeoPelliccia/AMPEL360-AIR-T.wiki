@@ -1,3 +1,12 @@
+```
+\ \  / /  | |  | |  
+ \ \/ / __ _ _ __   ___   | |  | |  
+  \  / / _` | '_ \ / _ \  | |  | |  
+  /  \| (_| | | | | (_) | | |__| |  
+ /_/\_\\__,_|_| |_|\___/   \____/
+```
+
+
 ## **`Welcome`** to the **AMPEL360 Q100** documentation and development environment.
 This page explains how to set up your environment, navigate the repository, and contribute safely.
 
