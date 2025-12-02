@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Technology Subsystems</h1>
+
 <p>The <strong>T-TECHNOLOGY</strong> axis contains 15 subsystems covering all on-board aircraft systems. This is the largest and most technically complex axis in the OPT-IN Framework.</p>
 <hr>
 
