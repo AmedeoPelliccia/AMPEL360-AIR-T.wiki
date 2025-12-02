@@ -1,51 +1,8 @@
-```mermaid
-mindmap
-  root((T-TECHNOLOGY))
-    A-AIRFRAME
-      Structure
-      Doors, Windows
-      Fuselage, Wings
-    M-MECHANICS
-      Flight Controls
-      Hydraulics
-      Landing Gear
-    E1-ENVIRONMENT
-      Air Conditioning
-      Fire Protection
-      Ice & Rain
-    D-DATA
-      Recording Systems
-    E2-ENERGY
-      Electrical Power
-      Inerting
-    O-OPERATING_SYSTEMS
-      IMA Governance
-    P-PROPULSION
-      Engines
-      Fuel Control
-      APU
-    E3-ELECTRONICS
-      Navigation
-      Avionics Hardware
-    L1-LOGICS
-      Autoflight
-      Control Laws
-    L2-LINKS
-      Communications
-      Networks
-    I-INFO_INTEL
-      Displays
-      Maintenance Systems
-    C1-COCKPIT_CABIN
-      Interior Systems
-      Lighting, Water
-    C2-CIRCULAR_CRYO
-      H₂ Fuel Systems
-      SAF, Carbon Accounting
-    I2-R_AND_D
-      AI Integration
-      Advanced Features
-    A2-AERODYNAMICS
-      Active Aero
-      Manipulation
-```
+---
+
+**AMPEL360 Q100 — OPT-IN Framework Documentation**  
+This document is part of the AMPEL360-BWB-H2-Hy-E structured documentation system.  
+All content complies with the OPT-IN axes (O–P–T–I–N), ATA/iSpec hierarchy, and the mandatory XX-00 lifecycle skeleton.
+
+© AMPEL360 Program — All rights reserved.  
+Use of this document is restricted to authorized stakeholders and governed by the AMPEL360 Documentation Management Policy.
