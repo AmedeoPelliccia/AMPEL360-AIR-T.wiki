@@ -1,21 +1,5 @@
 ## Select Your Channel
 
-```mermaid
-flowchart LR
-    LC1["🔧 LC-01\nDesign\nEngineering"]
-    LC2["📋 LC-02\nCertification"]
-    LC3["✈️ LC-03\nOperations\nMRO"]
-    LC4["🧠 LC-04\nData AI\nDPP"]
-    LC5["🏢 LC-05\nOrganization\nManagement"]
-    LC6["💰 LC-06\nResources\nFinance"]
-    
-    style LC1 fill:#e3f2fd,stroke:#1565c0
-    style LC2 fill:#fce4ec,stroke:#c2185b
-    style LC3 fill:#e8f5e9,stroke:#2e7d32
-    style LC4 fill:#f3e5f5,stroke:#7b1fa2
-    style LC5 fill:#fff8e1,stroke:#f9a825
-    style LC6 fill:#ffebee,stroke:#c62828
-```
 
 | Channel | Audience | Primary Focus |
 |---------|----------|---------------|
