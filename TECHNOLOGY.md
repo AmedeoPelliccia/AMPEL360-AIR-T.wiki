@@ -6,7 +6,7 @@
 
 <html>
 <body>
-<!--StartFragment--><h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">Complete ATA Mapping</h2>
+<!--StartFragment--><h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">Example ATA Mapping</h2>
 <h3 class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5">A — Airframe</h3>
 <p class="font-claude-response-body whitespace-normal break-words">Structures, doors, windows, fuselage, nacelles, stabilizers, wings.</p>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
