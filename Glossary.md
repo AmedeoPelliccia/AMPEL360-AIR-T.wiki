@@ -33,6 +33,46 @@ Related: [[Versioning_and_EIS_Tagging]]
 
 ---
 
+### PDDDS — Product Digital Data Development, Distribution and Sustainment System
+
+The AMPEL360 Q100 digital environment is a **Product Digital Data Development, Distribution and Sustainment System (PDDDS)**.
+
+It governs the full lifecycle of **digital product data**:
+
+- Development (creation and evolution of documents, models, schemas, NN artefacts)
+- Distribution (making the right information available to the right LC audience)
+- Sustainment (long-term maintenance, versioning, EIS tagging and retirement)
+
+It sits on top of:
+
+- The **OPT-IN Framework** (O–P–T–I–N axes and ATA structure)
+- The **Extended CSDB** (metadata and traceability)
+- The **LC channels** (LC-01…LC-06) and their sub-audiences
+- The **RBAC/IAM** model (who can view, edit, approve and retire artefacts)
+
+Related: [[OPT-IN_Framework]], [[CSDB_Extended_Overview]], [[LC-01_Design_Engineering_Home]] … [[LC-06_Resources_Finance_Home]]
+
+---
+
+### IGCM — Information Generation, Control & Management
+
+**Information Generation, Control & Management (IGCM)** is the control layer of the PDDDS system.
+
+It defines how:
+
+- Information is **generated** (templates, lifecycle folders, buckets, validators)
+- Information is **controlled** (status, approvals, RBAC, IAM, CSDB rules)
+- Information is **managed** over time (traceability, versioning, EIS tags, audits)
+
+IGCM ensures that:
+
+- Every artefact in the OPT-IN / ATA tree has clear **ownership**, **status** and **applicability (LC)**  
+- Flows between design, certification, operations, data/AI and management are **governed and auditable**
+- AI/NN and DPP content (ATA 95–98) is integrated into the same governance fabric
+
+Related: [[Documentation_Management_Policy]], [[AI_ML_Safety_and_Lifecycle_ATA_95-98]], [[RBAC_Overview]], [[IAM_Overview]]
+
+
 ## 2. Frameworks & Axes
 
 ### OPT-IN
