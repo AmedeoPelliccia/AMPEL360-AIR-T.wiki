@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
+
 <p>This guide helps you navigate and contribute to the AMPEL360 Q100 repository.</p>
 <hr>
 <h2>Prerequisites</h2>
