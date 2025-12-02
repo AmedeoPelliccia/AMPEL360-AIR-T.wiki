@@ -1,5 +1,3 @@
-# Navigation
-
 ### Overview
 - [[Home]]
 - [[Getting Started]]
@@ -20,14 +18,6 @@
 - [[ATA Chapter Index]]
 - [[Cross-ATA Buckets]]
 - [[Lifecycle Folders]]
-
----
-
-**Quick Reference**
-- Model: Q100
-- EIS: 2029-Q2
-- Chapters: 83
-- Folders: 1,162
 
 ---
 
