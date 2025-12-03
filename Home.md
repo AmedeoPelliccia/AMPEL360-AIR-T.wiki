@@ -14,7 +14,7 @@
 
 **System Type:** PDDDDS — *Product Digital Data Development, Distribution and Sustainment System*  
 **Business View:** DPP&P — *Digital Products, Platforms & Portfolios*  
-**Core Function:** Information Generation, Control & Management (**IGCM**)
+**Core Function:** IGCM — *Information Generation, Control & Management*
 
 ---
 
