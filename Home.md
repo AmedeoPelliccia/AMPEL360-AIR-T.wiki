@@ -22,9 +22,11 @@
 
 # IDLE_Standard_Channels
 
+```markdown
 **Framework:** Integrated Digital Living Ecosystems (IDLE)
 **Channels:** IDLE01–IDLE09
 **Applicability:** Smart cities, mobility, housing, health, energy, digital public services, community platforms, and hybrid physical–digital ecosystems.
+```
 
 This page defines a **standard channel model** for structuring documentation, governance and development across integrated digital living ecosystems.
 
