@@ -1,6 +1,4 @@
-# LC-03 — Operations & MRO
-
-Applicability: [LC-03]
+## *Applicability: [LC-03]*
 
 ✈️ **Channel for airline ops, OCC, dispatch, ground ops, turnaround coordinators, maintenance planners and MRO engineers**
 
