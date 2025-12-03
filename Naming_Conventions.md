@@ -1,5 +1,4 @@
-# Naming_Conventions
-
+# 
 **Applicability:** All AMPEL360 Q100 repositories, CSDB items, wiki pages and CI artefacts  
 **Audience:** All contributors (engineering, certification, operations, data/AI, management)  
 **Related Pages:** [[OPT_IN_Framework]] · [[Lifecycle_Folders]] · [[Cross_ATA_Buckets]] · [[ATA_Chapter_Guide]] · [[CSDB_Item_Templates]] · [[Classification_and_Metadata_Rules]] · [[Versioning_and_EIS_Tagging]]
