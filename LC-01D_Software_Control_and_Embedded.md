@@ -193,7 +193,7 @@ LC-01D_Software_Control_and_Embedded/
 ## 9. Cross-Domain References
 
 * [[LC-01A_Airframe_and_Structures]]
-* [[LC-01B_Propulsion_and_Energy]]
+* [[LC-01B_Systems_and_Equipment]]
 * [[LC-01C_Flight_Controls_and_Auto_Flight]]
 * [[LC-02A_Software_Verification]]
 * [[LC-02B_Safety_and_Certification]]
