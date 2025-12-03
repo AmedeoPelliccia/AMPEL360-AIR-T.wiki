@@ -1,6 +1,4 @@
-# LC-02 — Certification & Authorities
-
-Applicability: [LC-02]
+## *Applicability: [LC-02]*
 
 📋 **Channel for DERs, certification engineers, safety analysts, and authority liaisons**
 
