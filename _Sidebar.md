@@ -136,6 +136,20 @@
 * [[LC-09B_Agentic_Orchestration_and_Optimization]] — Multi-agent orchestration, schedulers, optimizers.
 * [[LC-09C_External_Platforms_and_Integrations]] — External platforms/APIs, partner systems, ecosystem integration.
 
+---
+
+## IDLE ECOSYSTEM CHANNELS (IDLE)
+
+* [[IDLE_Standard_Channels]] — IDLE overview and LC↔IDLE mapping.
+* [[IDLE01_Design_Architecture_and_System_Engineering]]
+* [[IDLE02_Testing_Certification_and_Authorities]]
+* [[IDLE03_Operations_Maintenance_and_Customer_Care]]
+* [[IDLE04_Data_Analytics_AI_and_Software_Development]]
+* [[IDLE05_Organization_and_Management]]
+* [[IDLE06_IT_Resources_and_Finance]]
+* [[IDLE07_Users_Partners_and_Open_Communities]]
+* [[IDLE08_Qualified_Workforce_Health_and_Wellbeing]]
+* [[IDLE09_Agencies_Automatizations_and_Supply_Chains_Optimizations]]
 
 ---
 
