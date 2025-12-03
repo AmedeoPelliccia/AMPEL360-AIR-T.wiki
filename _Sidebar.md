@@ -8,12 +8,27 @@
 
 ---
 
+## IDLE ECOSYSTEM CHANNELS (IDLE)
+
+* [[IDLE_Standard_Channels]] — Overview and LC↔IDLE mapping.
+* [[IDLE01_Design_Architecture_and_System_Engineering]]
+* [[IDLE02_Testing_Certification_and_Authorities]]
+* [[IDLE03_Operations_Maintenance_and_Customer_Care]]
+* [[IDLE04_Data_Analytics_AI_and_Software_Development]]
+* [[IDLE05_Organization_and_Management]]
+* [[IDLE06_IT_Resources_and_Finance]]
+* [[IDLE07_Users_Partners_and_Open_Communities]]
+* [[IDLE08_Qualified_Workforce_Health_and_Wellbeing]]
+* [[IDLE09_Agencies_Automatizations_and_Supply_Chains_Optimizations]]
+
+---
+
 ## LIFE-CYCLE CHANNELS (LC)
 
 ### LC-01 — Design & Systems Engineering
 
-**Home:** [[LC-01_Design_Engineering_Home]]
-**Scope:** Airframe, systems, propulsion, software, integration and performance engineering.
+**Home:** [[LC-01_Design_Engineering_Home]]  
+**Scope:** Airframe, systems, propulsion, software, integration and performance engineering.  
 **Typical roles:** Airframe designers, system engineers, performance engineers, software/controls engineers, integration leads.
 
 **Subchannels:**
@@ -28,8 +43,8 @@
 
 ### LC-02 — Certification & Authorities
 
-**Home:** [[LC-02_Certification_Home]]
-**Scope:** Safety assessment, DAL allocation, MoCs, authority interaction, Type Certification.
+**Home:** [[LC-02_Certification_Home]]  
+**Scope:** Safety assessment, DAL allocation, MoCs, authority interaction, Type Certification.  
 **Typical roles:** DERs, certification engineers, safety analysts, authority liaisons, chief engineers.
 
 **Subchannels:**
@@ -42,8 +57,8 @@
 
 ### LC-03 — Operations & MRO
 
-**Home:** [[LC-03_Operations_MRO_Home]]
-**Scope:** Flight operations, ground/turnaround operations, line/base maintenance, reliability.
+**Home:** [[LC-03_Operations_MRO_Home]]  
+**Scope:** Flight operations, ground/turnaround operations, line/base maintenance, reliability.  
 **Typical roles:** Airline ops, OCC, dispatch, turnaround coordinators, maintenance planners, MRO engineers.
 
 **Subchannels:**
@@ -56,8 +71,8 @@
 
 ### LC-04 — Data, AI & Digital Product Passport (DPP)
 
-**Home:** [[LC-04_Data_AI_DPP_Home]]
-**Scope:** Data schemas, pipelines, AI/ML models, DPP registry, AI governance and monitoring.
+**Home:** [[LC-04_Data_AI_DPP_Home]]  
+**Scope:** Data schemas, pipelines, AI/ML models, DPP registry, AI governance and monitoring.  
 **Typical roles:** Data engineers, AI/ML engineers, MLOps, DPP owners, AI safety/governance.
 
 **Subchannels:**
@@ -70,8 +85,8 @@
 
 ### LC-05 — Organization & Management
 
-**Home:** [[LC-05_Org_Management_Home]]
-**Scope:** Program governance, strategy, policies, risk, decision-support.
+**Home:** [[LC-05_Org_Management_Home]]  
+**Scope:** Program governance, strategy, policies, risk, decision-support.  
 **Typical roles:** Program managers, senior management, PMO, governance boards, risk managers.
 
 **Subchannels:**
@@ -84,8 +99,8 @@
 
 ### LC-06 — Resources & Finance
 
-**Home:** [[LC-06_Resources_Finance_Home]]
-**Scope:** Costs, industrialization, supply chain, investment and business cases.
+**Home:** [[LC-06_Resources_Finance_Home]]  
+**Scope:** Costs, industrialization, supply chain, investment and business cases.  
 **Typical roles:** Finance, controlling, procurement, industrialization, strategy, investors.
 
 **Subchannels:**
@@ -98,8 +113,8 @@
 
 ### LC-07 — Passengers & Community
 
-**Home:** [[LC-07_Passengers_Community_Home]]
-**Scope:** Passenger experience, public-facing safety/sustainability, community impact.
+**Home:** [[LC-07_Passengers_Community_Home]]  
+**Scope:** Passenger experience, public-facing safety/sustainability, community impact.  
 **Typical roles:** Customer experience, communications, marketing, community relations, NGOs, regulators (public-facing).
 
 **Subchannels:**
@@ -112,8 +127,8 @@
 
 ### LC-08 — Crew & Medical Operations
 
-**Home:** [[LC-08_Crew_Medical_Home]]
-**Scope:** Flight and cabin crew operations, training, medical and aeromedical procedures.
+**Home:** [[LC-08_Crew_Medical_Home]]  
+**Scope:** Flight and cabin crew operations, training, medical and aeromedical procedures.  
 **Typical roles:** Flight crew, cabin crew, trainers, company medical, aeromedical experts.
 
 **Subchannels:**
@@ -126,8 +141,8 @@
 
 ### LC-09 — Agentic & Manufacturing Systems (Non-Human)
 
-**Home:** [[LC-09_Agentic_Manufacturing_Home]]
-**Scope:** Non-human consumers of data: MES, robots, agents, optimization engines.
+**Home:** [[LC-09_Agentic_Manufacturing_Home]]  
+**Scope:** Non-human consumers of data: MES, robots, agents, optimization engines.  
 **Typical roles:** MES/automation engineers, digital factory, agentic systems developers (plus the agents themselves).
 
 **Subchannels:**
@@ -135,21 +150,6 @@
 * [[LC-09A_Manufacturing_and_Robotics_Systems]] — Manufacturing/assembly robots, MES interfaces, cell schemas.
 * [[LC-09B_Agentic_Orchestration_and_Optimization]] — Multi-agent orchestration, schedulers, optimizers.
 * [[LC-09C_External_Platforms_and_Integrations]] — External platforms/APIs, partner systems, ecosystem integration.
-
----
-
-## IDLE ECOSYSTEM CHANNELS (IDLE)
-
-* [[IDLE_Standard_Channels]] — IDLE overview and LC↔IDLE mapping.
-* [[IDLE01_Design_Architecture_and_System_Engineering]]
-* [[IDLE02_Testing_Certification_and_Authorities]]
-* [[IDLE03_Operations_Maintenance_and_Customer_Care]]
-* [[IDLE04_Data_Analytics_AI_and_Software_Development]]
-* [[IDLE05_Organization_and_Management]]
-* [[IDLE06_IT_Resources_and_Finance]]
-* [[IDLE07_Users_Partners_and_Open_Communities]]
-* [[IDLE08_Qualified_Workforce_Health_and_Wellbeing]]
-* [[IDLE09_Agencies_Automatizations_and_Supply_Chains_Optimizations]]
 
 ---
 
@@ -384,3 +384,4 @@
 * [[Variant_Families_Q80_Q100_Q120]]
 * [[Mass_and_Geometry_Baselines]]
 * [[Performance_Framework]]
+```
