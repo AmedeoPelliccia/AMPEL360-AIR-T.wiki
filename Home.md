@@ -1,46 +1,55 @@
 # AMPEL360 Q100 Wiki
 
 ```text
-\ \  / /  | |  | |  
- \ \/ / __ _ _ __   ___   | |  | |  
-  \  / / _` | '_ \ / _ \  | |  | |  
-  /  \| (_| | | | | (_) | | |__| |  
- /_/\_\\__,_|_| |_|\___/   \____/
+ █████╗ ███╗   ███╗██████╗ ███████╗██╗     ██████╗  ██████╗  ██████╗ 
+██╔══██╗████╗ ████║██╔══██╗██╔════╝██║     ╚════██╗██╔════╝ ██╔═████╗
+███████║██╔████╔██║██████╔╝█████╗  ██║      █████╔╝███████╗ ██║██╔██║
+██╔══██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██║      ╚═══██╗██╔═══██╗████╔╝██║
+██║  ██║██║ ╚═╝ ██║██║     ███████╗███████╗██████╔╝╚██████╔╝╚██████╔╝
+╚═╝  ╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚══════╝╚═════╝  ╚═════╝  ╚═════╝ 
 ```
 
-![Welcome to AMPEL360 Q100](AMPEL360_Welcome.png)
-
-**Blended-Wing-Body Hydrogen-Hybrid Electric Aircraft**
+**Blended-Wing-Body Hydrogen-Hybrid Electric Aircraft**  
 *Documentation Hub — OPT-IN Framework v1.1*
 
-**System Type:** Product Digital Data Development, Distribution and Sustainment System (**PDDDS**)
+**System Type:** Product Digital Data Development, Distribution and Sustainment System (**PDDDS**)  
 **Core Function:** Information Generation, Control & Management (**IGCM**)
 
 ---
 
 ## 1. Who are you? (Select your Life-Cycle Channel)
 
-Choose the channel that best matches your role. Each channel has its own “sub-environment” (landing page, views, filters).
+Choose the channel that best matches your role or context.  
+Each LC has its own landing page and sub-environments.
 
-* 🔧 **Design & Systems Engineering — [[LC-01_Design_Engineering_Home]]**
-  Airframe, systems, flight controls, software, integration, performance.
+* 🔧 **Design & Systems Engineering — [[LC-01_Design_Engineering_Home]]**  
+  Airframe, systems, propulsion, software, integration, performance.
 
-* 📋 **Certification & Authorities — [[LC-02_Certification_Home]]**
+* 📋 **Certification & Authorities — [[LC-02_Certification_Home]]**  
   Safety, requirements, V&V, means of compliance, evidence, audits.
 
-* ✈️ **Operations & MRO — [[LC-03_Operations_MRO_Home]]**
+* ✈️ **Operations & MRO — [[LC-03_Operations_MRO_Home]]**  
   Flight ops, ground ops, turnaround, MRO tasks and workcards.
 
-* 🧠 **Data, AI & DPP — [[LC-04_Data_AI_DPP_Home]]**
+* 🧠 **Data, AI & DPP — [[LC-04_Data_AI_DPP_Home]]**  
   Schemas, datasets, NN models, AI lifecycle, Digital Product Passports.
 
-* 🏢 **Organization & Management — [[LC-05_Org_Management_Home]]**
+* 🏢 **Organization & Management — [[LC-05_Org_Management_Home]]**  
   Governance, program status, policies, risk and decision support.
 
-* 💰 **Resources & Finance — [[LC-06_Resources_Finance_Home]]**
+* 💰 **Resources & Finance — [[LC-06_Resources_Finance_Home]]**  
   Cost, industrialization, supply chain, investment, business cases.
 
-> If you are not sure, start with **[[Getting_Started]]** and then come back to pick your LC.
+* 🎫 **Passengers & Community — [[LC-07_Passengers_Community_Home]]**  
+  Public-facing view of safety, comfort, sustainability and community impact.
+
+* ⛑ **Crew & Medical Operations — [[LC-08_Crew_Medical_Home]]**  
+  Flight and cabin crew procedures, medical capabilities and emergency care.
+
+* 🤖 **Agentic & Manufacturing Systems — [[LC-09_Agentic_Manufacturing_Home]]**  
+  Schemas, APIs and contracts for MES, robotics and digital agents (non-human audience).
+
+If you are not sure, start with **[[Getting_Started]]** and then come back to pick your LC.
 
 ---
 
@@ -48,34 +57,36 @@ Choose the channel that best matches your role. Each channel has its own “sub-
 
 The AMPEL360 documentation and digital product data are organized using the **OPT-IN Framework**:
 
-* **O — Organization**
-  Policies, limitations, maintenance philosophy.
+* **O — Organization**  
+  Policies, operational limitations, maintenance philosophy.  
   See: [[O-Organization_Axis]], [[ATA_00_General]], [[ATA_01_Operations_Information]]
 
-* **P — Program**
-  Geometry, lifting & shoring, towing, servicing, aircraft-level views.
+* **P — Program**  
+  Geometry, lifting & shoring, towing, servicing, aircraft-level views.  
   See: [[P-Program_Axis]], [[ATA_06_Dimensions_and_Areas]]
 
-* **T — Technology**
-  On-board systems, structures, propulsion, powerplant.
+* **T — Technology**  
+  On-board systems, structures, propulsion, powerplant.  
   See: [[T-Technology_Axis]], [[Technology_Subsystems_Index]]
 
-* **I — Infrastructures**
-  Airports, hydrogen value chains, logistics, supply chain infrastructures.
+* **I — Infrastructures**  
+  Airports, hydrogen value chains, logistics, supply chain infrastructures.  
   See: [[I-Infrastructures_Axis]], [[ATA_85_Circularity_Infrastructure]]
 
-* **N — Neural Networks**
-  AI/ML, Digital Product Passport, AI integration, traceability and audit.
+* **N — Neural Networks**  
+  AI/ML, Digital Product Passport, AI integration, traceability and audit.  
   See: [[N-Neural_Networks_Axis]], [[ATA_95_Neural_Networks]]
 
 Core structural rules:
 
-* Every ATA chapter has a **lifecycle layer** `XX-00_GENERAL` with **14 folders**.
+* Every ATA chapter has a **lifecycle layer** `XX-00_GENERAL` with **14 folders**.  
   See: [[Lifecycle_Folders]]
-* Cross-functional content uses **buckets** `XX-10…XX-90`.
+* Cross-functional content uses **buckets** `XX-10…XX-90`.  
   See: [[Cross-ATA_Buckets]]
-* Naming, IDs and paths follow strict patterns.
+* Naming, IDs and paths follow strict patterns.  
   See: [[Naming_Conventions]]
+
+For a system-level view of all chapters, use **[[ATA_Chapter_Guide]]**.
 
 ---
 
@@ -83,104 +94,149 @@ Core structural rules:
 
 ### 3.1. New contributor: get oriented
 
-1. Read **[[Getting_Started]]** for environment, hooks and validators.
-2. Check **[[OPT-IN_Framework]]** to understand axes, lifecycle and buckets.
-3. Use **[[ATA_Chapter_Guide]]** if you already know the ATA you care about.
+If you are new to the project:
+
+1. Read **[[Getting_Started]]**:
+   * Clone the repository
+   * Install pre-commit hooks
+   * Learn and run validators
+
+2. Review the **OPT-IN structure**:
+   * [[OPT-IN_Framework]]
+   * [[Lifecycle_Folders]]
+   * [[Cross-ATA_Buckets]]
+   * [[ATA_Chapter_Guide]]
+
+3. Identify your **LC channel** from Section 1 and jump to its home page.
 
 ---
 
-### 3.2. Design, Systems & Engineering work
+### 3.2. Design, Systems & Engineering work (LC-01)
 
 If you are designing or modifying systems, structures or software:
 
 * Go to **[[LC-01_Design_Engineering_Home]]**.
 * Navigate via:
-
   * **T-Axis**: [[T-Technology_Axis]]
   * **ATA**: e.g. [[ATA_21_Air_Conditioning_and_Pressurization]], [[ATA_28_Fuel_and_Hydrogen_Systems]], [[ATA_53_Fuselage]], [[ATA_57_Wings]]
 * Use the lifecycle folders:
-
   * `XX-00-03_Requirements`
   * `XX-00-04_Design`
   * `XX-00-05_Interfaces`
   * `XX-00-06_Engineering`
   * `XX-00-07_V_AND_V`
-
-For file structure and templates, see **[[Getting_Started]]** and **[[Lifecycle_Folders]]**.
+* Reference:
+  * [[Technology_Subsystems_Index]]
+  * [[Performance_Framework]]
 
 ---
 
-### 3.3. Certification, Safety & Compliance
+### 3.3. Certification, Safety & Compliance (LC-02)
 
 If you work with safety, compliance or authorities:
 
 * Go to **[[LC-02_Certification_Home]]**.
 * Focus on:
-
   * `XX-00-02_Safety`
   * `XX-00-03_Requirements`
   * `XX-00-07_V_AND_V`
   * `XX-00-10_Certification`
 * Check AI/ML safety and DAL topics in **[[AI_ML_Safety_and_Lifecycle_ATA_95-98]]**.
-* Reference standards: **[[Certification_Standards_DO-178C_DO-254_CS-25]]**.
+* Reference standards:
+  * [[Certification_Standards_DO-178C_DO-254_CS-25]]
 
 ---
 
-### 3.4. Operations, MRO & Turnaround
+### 3.4. Operations, MRO & Turnaround (LC-03)
 
 If you are focused on operations:
 
 * Go to **[[LC-03_Operations_MRO_Home]]**.
 * Use:
-
   * Buckets `XX-10_Operations` and `XX-30_ANCHORS`
   * Lifecycle folders `XX-00-12_Services` and `XX-00-14_Ops_Std_Sustain`
 * Typical navigation:
-
   * **Infrastructures (I-Axis)**: [[ATA_02_Ground_Operations_Information]], [[ATA_10_Parking_and_Mooring]]
   * **Ops content**: [[Ground_Procedures]], [[Turnaround_Operations]], [[MRO_Tasks_and_Workcards]]
 
 ---
 
-### 3.5. Data, AI, Neural Networks & DPP
+### 3.5. Data, AI, Neural Networks & DPP (LC-04)
 
 If your work is data, AI or DPP:
 
 * Go to **[[LC-04_Data_AI_DPP_Home]]**.
 * Core chapters:
-
   * [[ATA_95_Neural_Networks]]
   * [[ATA_96_Digital_Product_Passport]]
   * [[ATA_97_AI_Integration]]
   * [[ATA_98_Traceability_and_Audit]]
 * Typical buckets:
-
   * `XX-40_Software`
   * `XX-90_Tables_Schemas`
 * See also:
-
   * [[Data_Schemas_XX-90]]
   * [[Model_Interfaces_XX-00-05]]
   * [[CSDB_Extended_Overview]]
 
 ---
 
-### 3.6. Governance, Management & Finance
+### 3.6. Governance, Management & Finance (LC-05, LC-06)
 
 For governance and management views:
 
 * Go to **[[LC-05_Org_Management_Home]]** and **[[LC-06_Resources_Finance_Home]]**.
 * Start with:
-
   * [[Documentation_Management_Policy]]
   * [[Classification_and_Metadata_Rules]]
   * [[Versioning_and_EIS_Tagging]]
-* For program, cost and industrialization views:
 
-  * [[AMPEL360_Q100_Overview]]
-  * [[Variant_Families_Q80_Q100_Q120]]
-  * [[Life_Cycle_Assessment_LCA]]
-  * [[Carbon_Accounting_Framework]]
+For program, cost and industrialization views:
+
+* [[AMPEL360_Q100_Overview]]
+* [[Variant_Families_Q80_Q100_Q120]]
+* [[Life_Cycle_Assessment_LCA]]
+* [[Carbon_Accounting_Framework]]
+
+---
+
+### 3.7. Passengers & Community (LC-07)
+
+If you need public-facing or community-oriented information:
+
+* Go to **[[LC-07_Passengers_Community_Home]]**.
+* Use:
+  * [[Q100_Passenger_Journey]]
+  * [[Q100_Cabin_Experience]]
+  * [[Q100_Sustainability_for_Passengers]]
+  * [[Q100_Community_Impact_and_Noise]]
+* LC-07 content is written in accessible language and aligned with internal safety and sustainability baselines.
+
+---
+
+### 3.8. Crew & Medical Operations (LC-08)
+
+If you are flight crew, cabin crew or involved in medical operations:
+
+* Go to **[[LC-08_Crew_Medical_Home]]**.
+* Focus on:
+  * Crew procedures and checklists derived from `XX-10_Operations`
+  * Safety and emergency items derived from `XX-00-02_Safety` and `XX-00-10_Certification`
+  * Medical capabilities and procedures: [[Q100_Medical_Equipment_and_Procedures]]
+* LC-08 distills engineering and ops content into operationally usable material.
+
+---
+
+### 3.9. Agentic & Manufacturing Systems (LC-09)
+
+If you are integrating **non-human agents**, manufacturing systems or external platforms:
+
+* Go to **[[LC-09_Agentic_Manufacturing_Home]]**.
+* Core artefacts:
+  * Schemas and contracts in `XX-90_Tables_Schemas`
+  * APIs and events in `XX-00-05_Interfaces` and `XX-40_Software`
+  * Production planning schemas in `XX-00-09_Production_Planning`
+* LC-09 is the canonical place for **machine-readable** interfaces for MES, robotics and agentic orchestration.
 
 ---
 
@@ -188,22 +244,21 @@ For governance and management views:
 
 The AMPEL360 wiki + repository implement a unified digital data system:
 
-* **PDDDS — Product Digital Data Development, Distribution and Sustainment System**
-  The overall system governing how digital product data is created, distributed and sustained across all LC audiences.
+* **PDDDS — Product Digital Data Development, Distribution and Sustainment System**  
+  Governs how digital product data is created, distributed and sustained across all LC audiences.
 
-* **IGCM — Information Generation, Control & Management**
-  The control layer defining templates, statuses, approvals, versioning and audits for every artefact.
+* **IGCM — Information Generation, Control & Management**  
+  Defines templates, statuses, approvals, versioning and audits for every artefact.
 
-* **Extended CSDB (CSDB Ampliado)**
-  The metadata and traceability layer linking:
-
+* **Extended CSDB (CSDB Ampliado)**  
+  Metadata and traceability layer linking:
   * OPT-IN axes (O/P/T/I/N)
   * ATA chapters
   * Lifecycle folders and buckets
   * LC audiences and sub-audiences
   * NN models and DPP entries
 
-For more details, see:
+For deeper details, see:
 
 * [[CSDB_Extended_Overview]]
 * [[CSDB_UI_Views_and_Dashboards]]
@@ -222,7 +277,6 @@ Before committing changes:
 
 * Install hooks: see **[[Pre-commit_Hooks]]**
 * Run validators:
-
   * [[Structure_Validator]]
   * [[Documentation_Validator]]
   * [[Drawing_Validator]]
@@ -235,10 +289,17 @@ CI/CD flows are documented in **[[GitHub_Actions_CI_CD]]**.
 ## 6. If you are lost
 
 1. Go to **[[Getting_Started]]**
-2. Check your LC channel (**Section 1** of this page)
-3. Use **[[Glossary]]** for terminology
-4. If something is missing or unclear, open a discussion in **GitHub Discussions** for the repo
+2. Identify your LC channel in **Section 1** and open its home page
+3. Use **[[Glossary]]** for terminology and acronyms
+4. If something is missing or unclear, open a discussion in **GitHub Discussions** for the repository
 
-*AMPEL360 Q100 — a PDDDS/IGCM environment for traceable, certifiable product data across the entire OPT-IN lifecycle.*
+---
 
+**AMPEL360 Q100 — OPT-IN Framework Documentation**  
+This document is part of the AMPEL360-BWB-H2-Hy-E structured documentation system.  
+All content complies with the OPT-IN axes (O–P–T–I–N), ATA/iSpec hierarchy, and the mandatory XX-00 lifecycle skeleton.
 
+*AMPEL360 Q100 — a PDDDS/IGCM environment for traceable, certifiable product data across the entire OPT-IN lifecycle and all human/non-human audiences.*
+
+© AMPEL360 Program — All rights reserved.  
+Use of this document is restricted to authorized stakeholders and governed by the AMPEL360 Documentation Management Policy.
