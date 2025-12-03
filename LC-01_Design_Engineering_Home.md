@@ -1,6 +1,4 @@
-# LC-01 — Design & Systems Engineering (Home)
-
-Applicability: [LC-01]
+## *Applicability: [LC-01]*
 
 LC-01 is the **Design & Systems Engineering channel** of the AMPEL360 PDDDS/IGCM environment.  
 If you work on airframe, systems, propulsion, software, integration or performance, this is your home.
