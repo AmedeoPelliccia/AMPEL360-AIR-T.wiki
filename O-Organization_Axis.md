@@ -1,193 +1,209 @@
-## *OPT-IN Axis O — Organization / ATA 00–05 Skeleton*
+## *Applicability: [O-Axis] · Cross-LC Governance Layer*
 
-This directory contains the **organizational backbone** of the AMPEL360 program along four core ATA chapters:
+### 🏛️ **Axis for organizational context, policies, airworthiness limitations and maintenance philosophy that constrain all LC channels.**
 
-- `ATA_00-GENERAL`
-- `ATA_01-MAINTENANCE_POLICY_INFORMATION`
-- `ATA_04-AIRWORTHINESS_LIMITATIONS`
-- `ATA_05-TIME_LIMITS_MAINTENANCE_CHECKS`
+The **O-Organization Axis** is the horizontal layer that defines how AMPEL360 is governed and operated, independently of any single ATA system. It is implemented primarily through:
 
-Each ATA chapter:
-
-- Implements the **standard XX-00 lifecycle skeleton** (`XX-00-01_Overview` … `XX-00-14_Ops_Std_Sustain`).
-- Implements the **cross-ATA bucket layer** (`XX-10_Operations` … `XX-90_Tables_Schemas_Diagrams`).
-- Is anchored in the **O-Axis** as part of the organizational and policy layer of AMPEL360.
+* **ATA 00 — General** (`ATA_00-GENERAL`)
+* **ATA 01 — Maintenance Policy Information** (`ATA_01-MAINTENANCE_POLICY_INFORMATION`)
+* **ATA 04 — Airworthiness Limitations** (`ATA_04-AIRWORTHINESS_LIMITATIONS`)
+* **ATA 05 — Time Limits & Maintenance Checks** (`ATA_05-TIME_LIMITS_MAINTENANCE_CHECKS`)
 
 ---
 
-## 1. ATA 00 – GENERAL (`ATA_00-GENERAL`)
+## 0. O-Axis Audiences & LC Channels
 
-**Purpose:** General program-level information and organizational context.
+The O-Axis content is consumed by multiple LC channels. Primary and secondary audiences:
 
-### 1.1 Lifecycle Layer — `00-00_GENERAL`
+### 0.1 Primary LC Audience
 
-Folders:
+| LC Channel                    | Focus                                         | Typical Roles                                         |
+| ----------------------------- | --------------------------------------------- | ----------------------------------------------------- |
+| [[LC-05_Org_Management_Home]] | Program governance, policies, risk, decisions | Program managers, PMO, governance boards, risk owners |
 
-- `00-00-01_Overview` — Program and organizational overview  
-- `00-00-02_Safety` — Safety governance and high-level safety principles  
-- `00-00-03_Requirements` — Organizational and program-level requirements  
-- `00-00-04_Design` — Design philosophy at program/organization level  
-- `00-00-05_Interfaces` — High-level organizational interfaces (internal/external)  
-- `00-00-06_Engineering` — Engineering governance, methods and standards  
-- `00-00-07_V_AND_V` — V&V policy and approval strategy  
-- `00-00-08_Prototyping` — Prototyping, demonstrators and piloting approach  
-- `00-00-09_Production_Planning` — Industrialization and production planning policies  
-- `00-00-10_Certification` — Certification strategy and authority interface principles  
-- `00-00-11_EIS_Versions_Tags` — Entry-into-service, baselines and tagging strategy  
-- `00-00-12_Services` — Service and support concept from organizational view  
-- `00-00-13_Subsystems_Components` — High-level breakdown of main subsystems/components  
-- `00-00-14_Ops_Std_Sustain` — Operational standards & sustainability policy
+### 0.2 Secondary LC Audiences
 
-Example governance artefact:
+| LC Channel                           | O-Axis Consumption Role                                       |
+| ------------------------------------ | ------------------------------------------------------------- |
+| [[LC-01_Design_Engineering_Home]]    | Design authority, configuration & change control rules        |
+| [[LC-02_Certification_Home]]         | Airworthiness limitations, MoC ownership, authority roles     |
+| [[LC-03_Operations_MRO_Home]]        | Ops & MRO policies, maintenance philosophy, MPD/limitations   |
+| [[LC-04_Data_AI_DPP_Home]]           | Data/AI governance, AI safety boards, DPP ownership           |
+| [[LC-06_Resources_Finance_Home]]     | Investment rules, LCA/cost governance, sustainability targets |
+| [[LC-07_Passengers_Community_Home]]  | Communication policies, sustainability narrative constraints  |
+| [[LC-08_Crew_Medical_Home]]          | Crew staffing, competence and medical governance              |
+| [[LC-09_Agentic_Manufacturing_Home]] | Governance of MES/robots/agents and decision rights           |
 
-- `00-00-14_Ops_Std_SustainSHM_Governance_Standard.md`  
-  Organizational standard for **SHM (Structural Health Monitoring) governance** under Ops/Sustainability.
-
-### 1.2 Cross-ATA Buckets — `00-10` … `00-90`
-
-- `00-10_Operations` — Operations-related organizational standards  
-- `00-20_Subsystems` — Organizational breakdown by subsystem family  
-- `00-30_ANCHORS` — Anchors for circularity, sustainability and lifetime commitments  
-- `00-40_Software` — Software governance and policy (non-ATA 95-specific)  
-- `00-50_Structures` — Structural governance and responsibilities  
-- `00-60_Storages` — Storage and inventory governance (data, parts, energy)  
-- `00-70_Propulsion` — High-level propulsion governance roles and responsibilities  
-- `00-80_Energy` — Energy & sustainability governance structures  
-- `00-90_Tables_Schemas_Diagrams` — Shared tables, schemas and diagrams for O-Organization
-
----
-
-## 2. ATA 01 – MAINTENANCE POLICY INFORMATION (`ATA_01-MAINTENANCE_POLICY_INFORMATION`)
-
-**Purpose:** Organizational layer for **maintenance policy and maintenance information frameworks**.
-
-### 2.1 Lifecycle Layer — `01-00_GENERAL`
-
-Folders:
-
-- `01-00-01_Overview` — Maintenance policy overview  
-- `01-00-02_Safety` — Safety implications of maintenance policies  
-- `01-00-03_Requirements` — Maintenance-related requirements and constraints  
-- `01-00-04_Design` — Design rules driven by maintenance policy (maintainability)  
-- `01-00-05_Interfaces` — Interfaces between maintenance org, operators, OEM, MROs  
-- `01-00-06_Engineering` — Engineering rules feeding maintenance policy (RCM, MSG-3, etc.)  
-- `01-00-07_V_AND_V` — V&V of maintenance programs and tools  
-- `01-00-08_Prototyping` — Trial programs, pilot maintenance schemes  
-- `01-00-09_Production_Planning` — Alignment of maintenance policy with production planning  
-- `01-00-10_Certification` — Maintenance policy aspects subject to authority approval  
-- `01-00-11_EIS_Versions_Tags` — Maintenance program versions and tagging  
-- `01-00-12_Services` — Maintenance support services and info services  
-- `01-00-13_Subsystems_Components` — Maintenance views by subsystem/component  
-- `01-00-14_Ops_Std_Sustain` — Maintenance standards linked to operations and sustainability
-
-### 2.2 Cross-ATA Buckets — `01-10` … `01-90`
-
-- `01-10_Operations` — Maintenance-operations interfaces and turnarounds  
-- `01-20_Subsystems` — Maintenance policy by subsystem domain  
-- `01-30_ANCHORS` — Maintenance-related anchors (life limits, inspection anchors)  
-- `01-40_Software` — Maintenance of software items and digital assets  
-- `01-50_Structures` — Structural maintenance policy (inspections, repairs)  
-- `01-60_Storages` — Spare parts, stocks, logistic storage policies  
-- `01-70_Propulsion` — Engine/APU maintenance policy hooks  
-- `01-80_Energy` — Maintenance of energy systems and circular assets  
-- `01-90_Tables_Schemas_Diagrams` — Maintenance policy tables, schemas and diagrams
-
----
-
-## 3. ATA 04 – AIRWORTHINESS LIMITATIONS (`ATA_04-AIRWORTHINESS_LIMITATIONS`)
-
-**Purpose:** Organizational view of **airworthiness limitations** and their management.
-
-### 3.1 Lifecycle Layer — `04-00_GENERAL`
-
-Folders:
-
-- `04-00-01_Overview` — Airworthiness limitations overall picture  
-- `04-00-02_Safety` — Safety case aspects linked to airworthiness limitations  
-- `04-00-03_Requirements` — Regulatory and internal requirements for limitations  
-- `04-00-04_Design` — Design rules and constraints imposed by limitations  
-- `04-00-05_Interfaces` — Interfaces with fleets, operators, authorities  
-- `04-00-06_Engineering` — Analyses supporting limitations (fatigue, damage tolerance…)  
-- `04-00-07_V_AND_V` — V&V of life limits, inspections and compliance evidence  
-- `04-00-08_Prototyping` — Validation on prototypes/demonstrators  
-- `04-00-09_Production_Planning` — Incorporation of limitations into production and configuration control  
-- `04-00-10_Certification` — Formal airworthiness limitations declaration and updates  
-- `04-00-11_EIS_Versions_Tags` — Versions and tags for limitations sets across EIS baselines  
-- `04-00-12_Services` — Service bulletins and service information linked to limitations  
-- `04-00-13_Subsystems_Components` — Limitations per subsystem/component  
-- `04-00-14_Ops_Std_Sustain` — Operational and sustainability standards derived from limitations
-
-### 3.2 Cross-ATA Buckets — `04-10` … `04-90`
-
-- `04-10_Operations` — Ops procedures constrained by limitations  
-- `04-20_Subsystems` — Airworthiness limitations by subsystem  
-- `04-30_ANCHORS` — Limitation anchors (inspection milestones, life limits)  
-- `04-40_Software` — Airworthiness-relevant software limitation aspects (if applicable)  
-- `04-50_Structures` — Structural life limits and inspections  
-- `04-60_Storages` — Storage-related limitations (time/condition-based)  
-- `04-70_Propulsion` — Engine/APU life limits  
-- `04-80_Energy` — Limitations for energy/circular assets if classified as airworthiness items  
-- `04-90_Tables_Schemas_Diagrams` — Official limitations tables and schemas
-
----
-
-## 4. ATA 05 – TIME LIMITS & MAINTENANCE CHECKS (`ATA_05-TIME_LIMITS_MAINTENANCE_CHECKS`)
-
-**Purpose:** Organizational structure for **time limits and maintenance checks**.
-
-### 4.1 Lifecycle Layer — `05-00_GENERAL`
-
-Folders:
-
-- `05-00-01_Overview` — Overview of time limits and maintenance checks  
-- `05-00-02_Safety` — Safety rationale behind checks and intervals  
-- `05-00-03_Requirements` — Regulatory and internal time-limit requirements  
-- `05-00-04_Design` — Design assumptions feeding time-limit definitions  
-- `05-00-05_Interfaces` — Interfaces to operators, MROs, CMS, MPD  
-- `05-00-06_Engineering` — Analyses and reliability studies backing intervals  
-- `05-00-07_V_AND_V` — Verification & validation of intervals and task sets  
-- `05-00-08_Prototyping` — Trials / pilot programs for new check schemes  
-- `05-00-09_Production_Planning` — Alignment of checks with production/configuration baselines  
-- `05-00-10_Certification` — Authority approval path for maintenance programs  
-- `05-00-11_EIS_Versions_Tags` — Tracking of changes vs EIS and fleet versions  
-- `05-00-12_Services` — Service concepts tied to maintenance checks (e.g. PBH, by-the-hour)  
-- `05-00-13_Subsystems_Components` — Time limits per subsystem/component  
-- `05-00-14_Ops_Std_Sustain` — Ops standards and sustainability aspects (e.g. optimized check patterns)
-
-### 4.2 Cross-ATA Buckets — `05-10` … `05-90`
-
-- `05-10_Operations` — Integration of time limits into ops planning (OCC, schedule)  
-- `05-20_Subsystems` — Subsystem-specific time limits and checks  
-- `05-30_ANCHORS` — Anchor tasks, major checks, structural milestones  
-- `05-40_Software` — Time or usage limits related to software where applicable  
-- `05-50_Structures` — Structural checks (C/D checks, SHM-driven)  
-- `05-60_Storages` — Shelf-life limits and storage checks  
-- `05-70_Propulsion` — Engine/APU time limits and check cycles  
-- `05-80_Energy` — Energy storage and circular container time limits  
-- `05-90_Tables_Schemas_Diagrams` — MPD-style tables, schemas and check diagrams
-
----
-
-## 5. How to Use the O-ORGANIZATION Skeleton
-
-- Use **`00-00_*` / `01-00_*` / `04-00_*` / `05-00_*`** folders for **lifecycle-stage documents** at organizational level.  
-- Use **`XX-10`…`XX-90`** folders for **cross-ATA, cross-system buckets** (operations, subsystems, software, etc.).  
-- Keep all documents **tagged** in front-matter as:
+Front-matter for O-axis documents should reflect this cross-LC nature:
 
 ```yaml
 applicability: [O-Axis]
+primary_lc: LC-05
+secondary_lc:
+  - LC-01
+  - LC-02
+  - LC-03
+  - LC-06
+axis: O
+```
+
+---
+
+## 1. O-Axis Structure Across ATA 00 / 01 / 04 / 05
+
+All four O-Axis ATA chapters share the **same structural pattern**, to keep governance consistent and machine-usable.
+
+### 1.1 Lifecycle Layer (XX-00_GENERAL)
+
+For each ATA:
+
+* `00-00_GENERAL/`
+* `01-00_GENERAL/`
+* `04-00_GENERAL/`
+* `05-00_GENERAL/`
+
+they all contain the **14 lifecycle folders**:
+
+1. `XX-00-01_Overview`
+2. `XX-00-02_Safety`
+3. `XX-00-03_Requirements`
+4. `XX-00-04_Design`
+5. `XX-00-05_Interfaces`
+6. `XX-00-06_Engineering`
+7. `XX-00-07_V_AND_V`
+8. `XX-00-08_Prototyping`
+9. `XX-00-09_Production_Planning`
+10. `XX-00-10_Certification`
+11. `XX-00-11_EIS_Versions_Tags`
+12. `XX-00-12_Services`
+13. `XX-00-13_Subsystems_Components`
+14. `XX-00-14_Ops_Std_Sustain`
+
+Example (ATA 00, organizational SHM standard):
+
+* `00-00-14_Ops_Std_SustainSHM_Governance_Standard.md`
+  → Defines structural health monitoring governance and responsibility at O-Axis level, consumed by LC-01, LC-02, LC-03 and LC-05.
+
+### 1.2 Cross-ATA Buckets (XX-10 … XX-90)
+
+For each ATA (00, 01, 04, 05), the **cross-ATA buckets** exist and are interpreted from an organizational/governance standpoint:
+
+* `XX-10_Operations` — Ops policies and organizational rules for operations
+* `XX-20_Subsystems` — Governance grouped by subsystem domain
+* `XX-30_ANCHORS` — Program-level anchors (life limits, circularity anchors, inspection anchors)
+* `XX-40_Software` — Governance of software items and digital tools (non-ATA 95-specific)
+* `XX-50_Structures` — Structural governance, responsibilities, SHM and inspection patterns
+* `XX-60_Storages` — Storage and inventory policies (spares, energy, data)
+* `XX-70_Propulsion` — Governance hooks for propulsion limits and policies
+* `XX-80_Energy` — Energy and sustainability governance (including circular assets)
+* `XX-90_Tables_Schemas_Diagrams` — Canonical governance tables and diagrams (e.g. MPD-style tables, limitation tables)
+
+---
+
+## 2. Per-ATA Organizational Focus
+
+### 2.1 ATA 00 — General (`ATA_00-GENERAL`)
+
+**Role:** Global organizational context for AMPEL360.
+
+* `00-00-*` — program and organization overview, safety management system, governance charters, high-level requirements and policies.
+* `00-10`…`00-80` — global operations, subsystems, structures, energy and propulsion governance.
+* `00-90_Tables_Schemas_Diagrams` — master organizational tables and schemas (org charts, governance matrices, RACI).
+
+### 2.2 ATA 01 — Maintenance Policy Information (`ATA_01-MAINTENANCE_POLICY_INFORMATION`)
+
+**Role:** Maintenance policy and information frameworks.
+
+* `01-00-*` — maintenance philosophy, MSG-3/RCM assumptions, maintenance program structure, interfaces with operators and MRO.
+* `01-10`…`01-80` — maintenance policy per operations, subsystem, structures, propulsion and energy.
+* `01-90_Tables_Schemas_Diagrams` — MPD-style tables, maintenance interval schemas and policy diagrams.
+
+### 2.3 ATA 04 — Airworthiness Limitations (`ATA_04-AIRWORTHINESS_LIMITATIONS`)
+
+**Role:** Organizational handling of airworthiness limitations.
+
+* `04-00-*` — airworthiness limitations overview, safety basis, engineering evidence, certification artifacts.
+* `04-10`…`04-80` — operations and subsystem views of airworthiness limitations (structures, propulsion, energy).
+* `04-90_Tables_Schemas_Diagrams` — official limitation tables and schemas used by LC-02 and LC-03.
+
+### 2.4 ATA 05 — Time Limits & Maintenance Checks (`ATA_05-TIME_LIMITS_MAINTENANCE_CHECKS`)
+
+**Role:** Time limits and maintenance check governance.
+
+* `05-00-*` — global philosophy for checks, time limits and reliability targets.
+* `05-10`…`05-80` — operations and subsystem views of checks (ops integration, structural checks, propulsion, energy).
+* `05-90_Tables_Schemas_Diagrams` — MPD time-limit tables, check packages, templates consumed by LC-03 and LC-08.
+
+---
+
+## 3. How O-Axis Feeds LC Channels
+
+### 3.1 LC-05 — Organization & Management
+
+* Uses **all four ATA O-Axis chapters** as primary sources.
+* Hosts governance docs that reference:
+
+  * `00-00-*` for global program governance
+  * `01-00-*` for maintenance policy governance
+  * `04-00-*` / `05-00-*` for limitations and time limits
+* LC-05 views are **readable overlays** on top of the more structured O-axis skeleton.
+
+### 3.2 LC-01 / LC-02 / LC-03 / LC-06 / LC-07 / LC-08 / LC-09
+
+* LC-01 / LC-02 derive **design authority, certification responsibility and approval flows** from `00-00-*`, `04-00-*`, `05-00-*`.
+* LC-03 & LC-08 consume **maintenance policies, time limits, airworthiness limitations** from ATA 01/04/05 to build procedures and workcards.
+* LC-06 consumes **cost, LCA and resource governance rules** defined under ATA 00/01/05.
+* LC-07 uses O-Axis constraints to frame public-facing sustainability and safety narrative.
+* LC-09 (agentic systems) uses O-Axis for **decision rights, human-in-the-loop rules** and constraints for MES/robots/agents.
+
+---
+
+## 4. O-Axis & Extended CSDB / Governance
+
+The O-Axis is tightly linked to:
+
+* [[Documentation_Management_Policy]]
+* [[Classification_and_Metadata_Rules]]
+* [[Versioning_and_EIS_Tagging]]
+* [[RBAC_Overview]] and [[IAM_Overview]]
+
+These define:
+
+* Who can create/modify/approve O-axis content.
+* How O-axis documents are classified and tagged in the Extended CSDB.
+* How changes to O-axis artefacts propagate into LC channels and ATA systems.
+
+Recommended minimal front-matter for O-Axis documents:
+
+```yaml
+applicability: [O-Axis]
+primary_lc: LC-05
+axis: O
 linked_ata:
   - ATA_00
   - ATA_01
   - ATA_04
   - ATA_05
-axis: O
-````
-
-* Reference LC-05 and LC-03/LC-06 when the document has strong organizational/ops/finance ties.
-
-This O-ORGANIZATION skeleton is the **organizational spine**: all policies, limitations, and maintenance philosophies should attach here before being propagated to other axes and LC channels.
-
+governance:
+  owner_role: "Program_Governance_Lead"
+  approval_body: "AMPEL360_Governance_Board"
+status: "DRAFT"
+version: "1.0"
 ```
-::contentReference[oaicite:0]{index=0}
-```
+
+---
+
+## 5. Navigation
+
+* Back to OPT-IN overview: [[OPT-IN_Framework]]
+
+* Back to LC-05 channel: [[LC-05_Org_Management_Home]]
+
+* ATA roots:
+
+  * [[ATA_00_General]]
+  * [[ATA_01_Maintenance_Policy_Information]]
+  * [[ATA_04_Airworthiness_Limitations]]
+  * [[ATA_05_Time_Limits_Maintenance_Checks]]
+
+* Back to main wiki: [[AMPEL360-Q100-Wiki-Homepage]]
