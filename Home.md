@@ -8,7 +8,7 @@
 ██║  ██║██║ ╚═╝ ██║██║     ███████╗███████╗██████╔╝╚██████╔╝╚██████╔╝
 ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚══════╝╚═════╝  ╚═════╝  ╚═════╝ 
 ```
-<img width="1024" height="687" alt="image" src="https://github.com/user-attachments/assets/c4546b30-3561-4b6c-a276-5962b028d189" />
+<img width="1024" height="687" alt="image" src="https://github.com/user-attachments/assets/ef851fca-44f3-4fc7-99e4-d792e54c9df6" />
 
 **Blended-Wing-Body Hydrogen-Hybrid Electric Aircraft**  
 *Documentation Hub — OPT-IN Framework v1.1*
