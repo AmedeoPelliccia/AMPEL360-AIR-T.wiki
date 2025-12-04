@@ -4,13 +4,13 @@
 **Framework:** [[IDLE_Standard_Channels|Integrated Digital Living Ecosystems (IDLE)]]  
 **Status:** Active  
 
-> Testing, conformity assessment, regulatory alignment, audits, and certification. 
+> Testing, conformity assessment, regulatory alignment, audits, and certification.  
 
 ---
 
 ## Overview
 
-IDLE02 governs all testing, quality assurance, certification, and regulatory compliance activities within integrated digital living ecosystems.  This channel ensures that systems, services, and products meet required standards, regulatory mandates, and quality benchmarks before deployment and throughout their operational lifecycle.
+IDLE02 governs all testing, quality assurance, certification, and regulatory compliance activities within integrated digital living ecosystems.  This channel ensures that systems, services, and products meet required standards, regulatory mandates, and quality benchmarks before deployment and throughout their operational lifecycle. 
 
 ---
 
@@ -105,7 +105,7 @@ graph LR
 | Domain | Key Regulations | Conformity Route |
 |--------|-----------------|------------------|
 | **Data Protection** | GDPR, ePrivacy | DPO review, DPIA |
-| **Accessibility** | EN 301 549, WCAG 2.1 | Accessibility audit |
+| **Accessibility** | EN 301 549, WCAG 2. 1 | Accessibility audit |
 | **Cybersecurity** | NIS2, Cyber Resilience Act | Security certification |
 | **AI Systems** | EU AI Act | Conformity assessment |
 | **Smart Cities** | ISO 37120, ISO 37122 | Third-party certification |
@@ -274,14 +274,12 @@ flowchart LR
 
 ## Cross-Channel Dependencies
 
-| Channel | Relationship |
-|---------|--------------|
-| [[IDLE01_Design_Architecture_and_System_Engineering\|IDLE01]] | Architecture must be testable; design for certification |
-| [[IDLE03_Operations_Maintenance_and_Customer_Care\|IDLE03]] | Operational testing, production monitoring, incident feedback |
-| [[IDLE04_Data_Analytics_AI_and_Software_Development\|IDLE04]] | CI/CD integration, automated testing, AI model validation |
-| [[IDLE05_Organization_and_Management\|IDLE05]] | Governance alignment, risk management, policy compliance |
-| [[IDLE06_IT_Resources_and_Finance\|IDLE06]] | Test infrastructure, tool licensing, certification budgets |
-| [[IDLE08_Qualified_Workforce_Health_and_Wellbeing\|IDLE08]] | Tester competencies, certification training |
+- **[[IDLE01_Design_Architecture_and_System_Engineering]]** — Architecture must be testable; design for certification
+- **[[IDLE03_Operations_Maintenance_and_Customer_Care]]** — Operational testing, production monitoring, incident feedback
+- **[[IDLE04_Data_Analytics_AI_and_Software_Development]]** — CI/CD integration, automated testing, AI model validation
+- **[[IDLE05_Organization_and_Management]]** — Governance alignment, risk management, policy compliance
+- **[[IDLE06_IT_Resources_and_Finance]]** — Test infrastructure, tool licensing, certification budgets
+- **[[IDLE08_Qualified_Workforce_Health_and_Wellbeing]]** — Tester competencies, certification training
 
 ---
 
@@ -291,7 +289,7 @@ This channel maps to the AMPEL360 Life-Cycle framework:
 
 | IDLE | LC | Focus |
 |------|-----|-------|
-| **IDLE02** | [[LC-02_Certification_Home\|LC-02]] | Testing & Certification |
+| **IDLE02** | [[LC-02_Certification_Home]] | Testing & Certification |
 
 ### LC-02 Alignment
 
@@ -333,10 +331,10 @@ This channel maps to the AMPEL360 Life-Cycle framework:
 - **Entry:** [Prerequisites for testing]
 - **Exit:** [Conditions for completion]
 
-## 6.  Risks and Mitigations
+## 6. Risks and Mitigations
 | Risk | Impact | Mitigation |
 |------|--------|------------|
-| ...  | ...    | ...        |
+| ...   | ...    | ...        |
 
 ## 7. Deliverables
 - [ ] Test cases
@@ -417,10 +415,10 @@ This channel maps to the AMPEL360 Life-Cycle framework:
 ## Getting Started
 
 1. **Review** the [[IDLE_Standard_Channels|IDLE Framework Overview]]
-2.  **Understand** applicable regulatory requirements for your domain
-3. **Access** test management and compliance tools
+2. **Understand** applicable regulatory requirements for your domain
+3.  **Access** test management and compliance tools
 4.  **Familiarize** yourself with templates and checklists
-5. **Engage** with the Quality Assurance Board for guidance
+5.  **Engage** with the Quality Assurance Board for guidance
 
 ---
 
