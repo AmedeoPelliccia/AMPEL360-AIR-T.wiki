@@ -253,10 +253,3 @@ LC-02A provides the baseline for hazard definition, analysis, mitigation, and tr
 
 ---
 
-Si quieres, produzco ahora:
-
-* **LC-02B_Certification_Roadmap**,
-* **LC-02A Hazard Registry inicial con 25 hazards para Q100**,
-* **Plantilla oficial HZ-ID.md**,
-* **Mermaid diagram del V-model Safety & Certification**,
-* o el **Safety Case Skeleton**.
