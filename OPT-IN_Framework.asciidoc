@@ -1,0 +1,286 @@
+# AMPEL360 OPT-IN Architecture
+
+## Master ATA, Lifecycle and Cross-ATA Specification
+
+The OPT-IN Framework defines a **unified, certifiable and traceable structure** for all AMPEL360 documentation.
+It integrates:
+
+* **O / P / T / I / N axes**
+* **ATA/iSpec numbering**
+* **Lifecycle Layer (XX-00)**
+* **Cross-ATA buckets (XX-10 to XX-90)**
+
+This ensures **stable naming**, **deterministic indexing**, **CGen compatibility**, and **GenCCC traceability** across the entire program.
+
+---
+
+# 1. O — ORGANIZATION (Program-Level Governance & General Information)
+
+```
+O-ORGANIZATION/
+├── ATA_00_General
+├── ATA_01_Operations_Information
+├── ATA_04_Airworthiness_Limitations
+└── ATA_05_Time_Limits_Maintenance_Checks
+```
+
+### Purpose
+
+Organizational information, governance, airworthiness limitations, operational generalities.
+
+---
+
+# 2. P — PROGRAM (Ground Handling, Servicing, Operational Primitives)
+
+```
+P-PROGRAM/
+├── ATA_06_Dimensions_and_Areas
+├── ATA_07_Lifting_and_Shoring
+├── ATA_08_Leveling_and_Weighing
+├── ATA_09_Towing_and_Taxiing
+└── ATA_12_Servicing
+```
+
+### Purpose
+
+Physical program-level information used during concept, certification, and operational planning.
+
+---
+
+# 3. T — TECHNOLOGY
+
+## (On-Board Systems, Airframe, Structures & Powerplant)
+
+Top-level index:
+
+```
+T-TECHNOLOGY/
+├── Technology_Subsystems_Index
+├── Performance_Framework
+├── Aircraft_Systems (ATA 20–49)
+├── Structures / Airframe (ATA 50–57)
+├── Propeller / Rotor (ATA 60–69)
+└── Powerplant & Propulsion (ATA 70–79)
+```
+
+---
+
+## 3.1 Aircraft Systems (ATA 20–49)
+
+```
+ATA_20_Standard_Practices_Airframe
+ATA_21_Air_Conditioning_and_Pressurization
+ATA_22_Auto_Flight
+ATA_23_Communications
+ATA_24_Electrical_Power
+ATA_25_Equipment_and_Furnishings
+ATA_26_Fire_Protection
+ATA_27_Flight_Controls
+ATA_28_Fuel_and_Hydrogen_Systems
+ATA_29_Hydraulic_Power
+ATA_30_Ice_and_Rain_Protection
+ATA_31_Indicating_and_Recording
+ATA_32_Landing_Gear
+ATA_33_Lighting
+ATA_34_Navigation
+ATA_35_Oxygen
+ATA_36_Pneumatics
+ATA_37_Vacuum
+ATA_38_Water_and_Waste
+ATA_39_Electrical_Electronic_Panels_and_Multipurpose_Components
+ATA_40_Multisystem
+ATA_41_Water_Ballast
+ATA_42_Integrated_Modular_Avionics
+ATA_43_Emergency_Solar_Panel_System
+ATA_44_Cabin_Systems
+ATA_45_Central_Maintenance_System
+ATA_46_Information_Systems
+ATA_47_Nitrogen_Generation_System
+ATA_48_In_Flight_Fuel_Dispensing
+ATA_49_APU
+```
+
+---
+
+## 3.2 Structures / Airframe (ATA 50–57)
+
+```
+ATA_50_Cargo
+ATA_51_Standard_Practices_Structures
+ATA_52_Doors
+ATA_53_Fuselage
+ATA_54_Nacelles_and_Pylons
+ATA_55_Stabilizers
+ATA_56_Windows
+ATA_57_Wings
+```
+
+---
+
+## 3.3 Propeller / Rotor (ATA 60–69)
+
+```
+ATA_60_Standard_Practices_Propeller_Rotor
+ATA_61_Propellers_and_Propulsors
+ATA_62_Main_Rotor
+ATA_63_Rotor_Drives
+ATA_64_Tail_Rotor
+ATA_65_Tail_Rotor_Drive
+ATA_66_Folding_Blades_and_Pylon
+ATA_67_Rotors_Flight_Controls
+ATA_68_Unassigned
+ATA_69_Unassigned
+```
+
+---
+
+## 3.4 Powerplant & Propulsion (ATA 70–79)
+
+```
+ATA_70_Standard_Practices_Engines
+ATA_71_Power_Plant
+ATA_72_Engine_Turbine_Turboprop_Turbofan
+ATA_73_Engine_Fuel_and_Control
+ATA_74_Ignition
+ATA_75_Bleed_Air
+ATA_76_Engine_Controls
+ATA_77_Engine_Indicating
+ATA_78_Exhaust
+ATA_79_Oil
+```
+
+---
+
+# 4. I — INFRASTRUCTURES (Ground, Hydrogen, Circularity, Digital)
+
+```
+I-INFRASTRUCTURES/
+├── ATA_02_Ground_Operations_Information
+├── ATA_03_Equipment_Requirements
+├── ATA_10_Parking_and_Mooring
+├── ATA_13_Special_Services
+├── ATA_85_Circularity_Infrastructure
+├── ATA_86_Hydrogen_Infrastructure
+├── ATA_87_Logistics_Infrastructure
+├── ATA_88_Thermal_and_Energy_Infrastructure
+├── ATA_89_Digital_and_AI_Infrastructure
+└── ATA_90_Supply_Chain_Infrastructure
+```
+
+### Purpose
+
+Ground systems, circularity, hydrogen, energy, logistics, supply chain, digital infrastructure.
+
+---
+
+# 5. N — NEURAL NETWORKS & DIGITAL PRODUCT PASSPORT (DPP)
+
+```
+N-NEURAL_NETWORKS/
+├── ATA_95_Neural_Networks
+├── ATA_96_Digital_Product_Passport
+├── ATA_97_AI_Integration
+└── ATA_98_Traceability_and_Audit
+```
+
+### Purpose
+
+AI pipelines, certifiable ML, UTCS, model governance, auditability.
+
+---
+
+# 6. LIFECYCLE LAYER (XX-00)
+
+Every ATA chapter must follow the **standard XX-00 lifecycle skeleton**:
+
+```
+XX-00-01_Overview
+XX-00-02_Safety
+XX-00-03_Requirements
+XX-00-04_Design
+XX-00-05_Interfaces
+XX-00-06_Engineering
+XX-00-07_V_AND_V
+XX-00-08_Prototyping
+XX-00-09_Production_Planning
+XX-00-10_Certification
+XX-00-11_EIS_Versions_Tags
+XX-00-12_Services
+XX-00-13_Subsystems_Components
+XX-00-14_Ops_Std_Sustain
+```
+
+Applicable to:
+
+* all ATA chapters
+* all infrastructures
+* all NN/DPP items
+* all on-board systems
+* all airframe and propulsion artifacts
+
+---
+
+# 7. CROSS-ATA BUCKETS (**XX-10 → XX-90**)
+
+Cross-ATA categories consolidate multi-system concerns or multi-disciplinary areas that span different ATA groups.
+
+```
+XX-10_Operations
+XX-20_Subsystems
+XX-30_ANCHORS
+XX-40_Software
+XX-50_Structures
+XX-60_Storages
+XX-70_Propulsion
+XX-80_Energy
+XX-90_Tables_Schemas
+```
+
+### Purpose
+
+Used for:
+
+* anchors & circularity
+* integrated subsystems
+* software-defined systems
+* energy & storage architectures
+* propulsion hybridization
+* shared tables, schemas and data models
+
+These buckets **do not replace ATA**, but consolidate artefacts shared across systems.
+
+---
+
+# 8. FINAL ARCHITECTURE OVERVIEW (ASCII MAP)
+
+```
+OPT-IN_FRAMEWORK/
+├── O-ORGANIZATION (ATA 00–05)
+├── P-PROGRAM (ATA 06–12)
+├── T-TECHNOLOGY 
+│   ├── Systems (ATA 20–49)
+│   ├── Structures (ATA 50–57)
+│   ├── Prop/Rotor (ATA 60–69)
+│   └── Propulsion (ATA 70–79)
+├── I-INFRASTRUCTURES (ATA 02,03,10,13,85–90)
+└── N-NEURAL_NETWORKS (ATA 95–98)
+
+# Applies Across All Above:
+XX-00_Lifecycle_Skeleton
+XX-10_to_XX-90_Cross-ATA_Buckets
+```
+
+---
+
+# 9. READY FOR CGen / GenCCC
+
+This structure is **fully deterministic**, **compliant with OPT-IN**, and ready for:
+
+* automated tree generation
+* cross-reference indexing
+* lifecycle completeness checks
+* regulatory mapping
+* DPP/UTCS traceability
+
+---
+
