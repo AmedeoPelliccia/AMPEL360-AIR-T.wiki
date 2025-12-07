@@ -314,7 +314,7 @@ OPEN → MITIGATED → VERIFIED → CLOSED
 ## 12. Related Pages
 
 * [[LC_02_Safety_Certification_Home]]
-* [[LC_02A_Safety_and_Hazards]]
+* [[LC-02A Safety and Hazards]]
 * [[LC_02C_Authorities_and_Conformity]]
 * [[GenCCC_Overview]]
 * [[UTCS_Overview]]
